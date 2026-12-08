@@ -1,18 +1,54 @@
 {
   "name": "claude-token-optimizer",
-  "version": "1.0.0",
-  "description": "Aggressive token optimization for Claude Code - 90%+ reduction via compression, caching, and smart routing",
+  "version": "2.0.0",
+  "description": "Aggressive token optimization for Claude Code - 90%+ reduction via compression, caching, smart routing, manifest, read-less, and auto model selection. Integrates techniques from nadim, anshma, drona, caveman.",
   "main": "src/index.js",
   "type": "module",
+  "bin": {
+    "token-optimizer": "src/index.js",
+    "cto": "src/index.js"
+  },
   "scripts": {
     "test": "node --test tests/*.test.js",
+    "test:watch": "node --test --watch tests/*.test.js",
     "build": "node build.js",
     "install:hooks": "node scripts/install-hooks.js",
-    "dev": "node --watch src/index.js"
+    "dev": "node --watch src/index.js",
+    "prepublishOnly": "npm test"
   },
-  "keywords": ["claude", "token", "optimization", "compression", "caching"],
+  "keywords": [
+    "claude",
+    "claude-code",
+    "token",
+    "token-usage",
+    "token-optimization",
+    "context-window",
+    "context-engineering",
+    "llm",
+    "ai",
+    "ai-coding",
+    "coding-agent",
+    "developer-tools",
+    "cli",
+    "optimizer",
+    "context",
+    "manifest",
+    "claude-md"
+  ],
   "license": "MIT",
+  "homepage": "https://github.com/kaushalboii/claude-chat-lean#readme",
+  "bugs": {
+    "url": "https://github.com/kaushalboii/claude-chat-lean/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/kaushalboii/claude-chat-lean"
+  },
+  "engines": {
+    "node": ">=18"
+  },
   "dependencies": {
+    "@anthropic-ai/tokenizer": "^0.0.4",
     "chalk": "^5.3.0",
     "js-yaml": "^4.1.0"
   },
