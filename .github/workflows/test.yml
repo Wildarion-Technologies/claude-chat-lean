@@ -18,6 +18,10 @@ jobs:
         run: |
           git config --global protocol.version 2
           git config --global http.version HTTP/2
+          cat ~/.gitconfig
+
+      - name: Verify Git config
+        run: git config --global --get protocol.version
 
       - uses: actions/checkout@v4
         with:
