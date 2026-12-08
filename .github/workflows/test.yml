@@ -18,14 +18,13 @@ jobs:
         run: |
           git config --global protocol.version 2
           git config --global http.version HTTP/2
-          cat ~/.gitconfig
 
-      - name: Verify Git config
-        run: git config --global --get protocol.version
-
-      - uses: actions/checkout@v4
-        with:
-          fetch-depth: 0
+      - name: Manual checkout with SHA-256 support
+        run: |
+          git config --global protocol.version 2
+          git config --global http.version HTTP/2
+          git clone --depth 0 https://github.com/Wildarion-Technologies/claude-chat-lean.git .
+          git config --global --add safe.directory /home/runner/work/claude-chat-lean/claude-chat-lean
 
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
