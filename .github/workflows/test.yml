@@ -14,12 +14,14 @@ jobs:
         node-version: [18, 20, 22]
 
     steps:
+      - name: Configure Git for SHA-256
+        run: |
+          git config --global protocol.version 2
+          git config --global http.version HTTP/2
+
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
-
-      - name: Configure Git for SHA-256
-        run: git config --global protocol.version 2 && git config --global http.version HTTP/2
 
       - name: Use Node.js ${{ matrix.node-version }}
         uses: actions/setup-node@v4
