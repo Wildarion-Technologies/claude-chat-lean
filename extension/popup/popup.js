@@ -161,7 +161,7 @@ function setupEventListeners() {
 
   // Action buttons
   elements.openDashboard.addEventListener('click', () => {
-    chrome.tabs.create({ url: 'https://github.com/kaushalboii/claude-chat-lean' });
+    chrome.tabs.create({ url: 'https://github.com/Wildarion-Technologies/claude-chat-lean' });
   });
 
   elements.clearStats.addEventListener('click', async () => {

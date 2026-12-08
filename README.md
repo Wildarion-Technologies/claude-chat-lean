@@ -5,17 +5,17 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/kaushalboii/claude-chat-lean"><img src="https://img.shields.io/github/stars/kaushalboii/claude-chat-lean?style=for-the-badge&logo=github&color=00D4AA" alt="Stars"></a>
-  <a href="https://github.com/kaushalboii/claude-chat-lean/releases"><img src="https://img.shields.io/github/v/release/kaushalboii/claude-chat-lean?style=for-the-badge&color=00D4AA" alt="Release"></a>
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean"><img src="https://img.shields.io/github/stars/Wildarion-Technologies/claude-chat-lean?style=for-the-badge&logo=github&color=00D4AA" alt="Stars"></a>
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean/releases"><img src="https://img.shields.io/github/v/release/Wildarion-Technologies/claude-chat-lean?style=for-the-badge&color=00D4AA" alt="Release"></a>
   <a href="https://www.npmjs.com/package/claude-token-optimizer"><img src="https://img.shields.io/npm/v/claude-token-optimizer?style=for-the-badge&logo=npm&color=CB3837" alt="NPM Version"></a>
-  <a href="https://github.com/kaushalboii/claude-chat-lean/blob/main/LICENSE"><img src="https://img.shields.io/github/license/kaushalboii/claude-chat-lean?style=for-the-badge&color=00D4AA" alt="License"></a>
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean/blob/main/LICENSE"><img src="https://img.shields.io/github/license/Wildarion-Technologies/claude-chat-lean?style=for-the-badge&color=00D4AA" alt="License"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/kaushalboii/claude-chat-lean/actions"><img src="https://img.shields.io/github/actions/workflow/status/kaushalboii/claude-chat-lean/test.yml?branch=main&style=for-the-badge&logo=github-actions" alt="Build Status"></a>
-  <a href="https://codecov.io/gh/kaushalboii/claude-chat-lean"><img src="https://img.shields.io/codecov/c/github/kaushalboii/claude-chat-lean?style=for-the-badge&logo=codecov" alt="Coverage"></a>
-  <a href="https://github.com/kaushalboii/claude-chat-lean/issues"><img src="https://img.shields.io/github/issues/kaushalboii/claude-chat-lean?style=for-the-badge&logo=github" alt="Issues"></a>
-  <a href="https://github.com/kaushalboii/claude-chat-lean/pulls"><img src="https://img.shields.io/github/issues-pr/kaushalboii/claude-chat-lean?style=for-the-badge&logo=github" alt="PRs"></a>
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean/actions"><img src="https://img.shields.io/github/actions/workflow/status/Wildarion-Technologies/claude-chat-lean/test.yml?branch=main&style=for-the-badge&logo=github-actions" alt="Build Status"></a>
+  <a href="https://codecov.io/gh/Wildarion-Technologies/claude-chat-lean"><img src="https://img.shields.io/codecov/c/github/Wildarion-Technologies/claude-chat-lean?style=for-the-badge&logo=codecov" alt="Coverage"></a>
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean/issues"><img src="https://img.shields.io/github/issues/Wildarion-Technologies/claude-chat-lean?style=for-the-badge&logo=github" alt="Issues"></a>
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean/pulls"><img src="https://img.shields.io/github/issues-pr/Wildarion-Technologies/claude-chat-lean?style=for-the-badge&logo=github" alt="PRs"></a>
 </p>
 
 ---
@@ -72,7 +72,7 @@ npm install -g claude-token-optimizer
 npx claude-token-optimizer --help
 
 # From source
-git clone https://github.com/kaushalboii/claude-chat-lean.git
+git clone https://github.com/Wildarion-Technologies/claude-chat-lean.git
 cd claude-chat-lean
 npm install
 npm link
@@ -419,10 +419,10 @@ Built by integrating and improving upon techniques from:
 
 ## 📞 Support
 
-- 📧 **Issues**: [GitHub Issues](https://github.com/kaushalboii/claude-chat-lean/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/kaushalboii/claude-chat-lean/discussions)
-- 📖 **Docs**: [Wiki](https://github.com/kaushalboii/claude-chat-lean/wiki)
-- 🐦 **Twitter**: [@kaushalboii](https://twitter.com/kaushalboii)
+- 📧 **Issues**: [GitHub Issues](https://github.com/Wildarion-Technologies/claude-chat-lean/issues)
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/Wildarion-Technologies/claude-chat-lean/discussions)
+- 📖 **Docs**: [Wiki](https://github.com/Wildarion-Technologies/claude-chat-lean/wiki)
+- 🐦 **Twitter**: [@Wildarion-Technologies](https://twitter.com/Wildarion-Technologies)
 
 ---
 
@@ -432,7 +432,7 @@ Built by integrating and improving upon techniques from:
 </p>
 
 <p align="center">
-  <a href="https://github.com/kaushalboii/claude-chat-lean/stargazers">
-    <img src="https://reporoster.com/stars/kaushalboii/claude-chat-lean" alt="Stargazers">
+  <a href="https://github.com/Wildarion-Technologies/claude-chat-lean/stargazers">
+    <img src="https://reporoster.com/stars/Wildarion-Technologies/claude-chat-lean" alt="Stargazers">
   </a>
 </p>

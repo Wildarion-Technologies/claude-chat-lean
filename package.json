@@ -36,13 +36,13 @@
     "claude-md"
   ],
   "license": "MIT",
-  "homepage": "https://github.com/kaushalboii/claude-chat-lean#readme",
+  "homepage": "https://github.com/Wildarion-Technologies/claude-chat-lean#readme",
   "bugs": {
-    "url": "https://github.com/kaushalboii/claude-chat-lean/issues"
+    "url": "https://github.com/Wildarion-Technologies/claude-chat-lean/issues"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/kaushalboii/claude-chat-lean"
+    "url": "https://github.com/Wildarion-Technologies/claude-chat-lean"
   },
   "engines": {
     "node": ">=18"
