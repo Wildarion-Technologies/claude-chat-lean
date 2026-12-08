@@ -23,7 +23,7 @@ jobs:
         run: |
           git config --global protocol.version 2
           git config --global http.version HTTP/2
-          git clone --depth 0 https://github.com/Wildarion-Technologies/claude-chat-lean.git .
+          git clone https://github.com/Wildarion-Technologies/claude-chat-lean.git .
           git config --global --add safe.directory /home/runner/work/claude-chat-lean/claude-chat-lean
 
       - name: Use Node.js ${{ matrix.node-version }}
